@@ -63,7 +63,6 @@ Nach dem Tod beginnt ein neuer Durchlauf (Roguelike-Prinzip).
 
 ## 📸 Screenshots
 
-*(Hier später Screenshots oder GIFs einfügen)*
 
 ---
 
@@ -76,4 +75,3 @@ Der Fokus lag auf sauberer Architektur, verständlichem Code und praxisnaher Ums
 
 ## 📧 Kontakt
 
-*(optional: dein GitHub/LinkedIn)*
